@@ -32,41 +32,6 @@
     <display-name>RU - РБК‑ТВ</display-name>
     <icon src="https://iptv-epg.org/images/-ECkgzR5zfVO4Kv3xuFOU0LBlF545_S9KWf-o-2xMBa2p8EHXJWJr9lDci0Zk2VRP9C84YNWh7F65UxfZFXIBDfNih2QeXjZI4GxAWgUyB6ACYeEBaMeDq-D3nAy3QOl9yZi1bgAczyFDUVTS7vmTg" />
   </channel>
-  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="NTV.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Расследование&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Познавательное&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Эксклюзивная информация из надежных источников. Документальные расследования, проводимые программой, затрагивают самые актуальные темы: организованную преступность и коррупцию, экономические преступления и терроризм. Зрителей ждут мнения участников событий, комментарии экспертов и версии правоохранительных органов.</desc>
-    <title lang="ru">ЧП. Расследование</title>
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261212235500 +0000" channel="NTV.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Познавательная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Познавательное&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span&gt;Мария Петрова&lt;/span&gt;</actor>
-    </credits>
-    <date>2026</date>
-    <desc lang="ru">С каждым днем все больше горожан стремятся перебраться поближе к природе. Как превратить свой загородный дом в удобное для жизни пространство, а заросший сорняками пустырь - в настоящий английский газон? Пожалуй, не все современные дачники могут дать ответ.  "Дачный ответ" - это кладезь полезных советов. Что можно создать или переделать у себя на даче и как при этом избежать неоправданных расходов? В копилке программы - ответы на все возможные вопросы благоустройства дома и приусадебного участка, а также - ценные рекомендации экспертов. Перед съемочной группой открываются ворота загородных коттеджей российских звезд и старинных европейских поместий. Подобные экскурсии в мир роскоши и комфорта дадут зрителям пищу для новых идей и смелых проектов.</desc>
-    <title lang="ru">Дачный ответ</title>
-  </programme>
-  <programme start="20261212235500 +0000" stop="20261213030000 +0000" channel="NTV.ru@HD">
-    <category lang="ru">Художественный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Боевик&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Фильм&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Владимир Юматов" /&gt;Владимир Юматов&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Сергей Жарков" /&gt;Сергей Жарков&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Ия Нинидзе" /&gt;Ия Нинидзе&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Агиль М. Гулиев" /&gt;Агиль М. Гулиев&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Антон Аносов" /&gt;Антон Аносов&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Марина Коняшкина" /&gt;Марина Коняшкина&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Марина Блейк" /&gt;Марина Блейк&lt;/span&gt;</actor>
-      <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Игорь Холодков" /&gt;Игорь Холодков&lt;/span&gt;</producer>
-    </credits>
-    <title lang="ru">Мы объявляем вам войну</title>
-  </programme>
   <programme start="20261213030000 +0000" stop="20261213050000 +0000" channel="NTV.ru@HD">
     <category lang="ru">Передача</category>
     <category lang="ru">&lt;span&gt;Ток-шоу&lt;/span&gt;</category>
@@ -1958,24 +1923,6 @@
     <desc lang="ru">Баста
 Телеканал НТВ продолжает серию атмосферных "Квартирников" камерным концертом главного рэпера страны Басты. Известный рэп-исполнитель, продюсер и совладелец музыкального лейбла Gazgolder представит зрителям телеканала свои лучшие хиты в акустическом варианте под аккомпанемент музыкантов. Зрителей и поклонников Василия Вакуленко ждёт живое исполнение песен, ставших хитами - "Сансара", "Обернись", "Выпускной", "Чистый кайф" и других. Лирические композиции рэпер исполнит с особой теплотой: поддержать певца придут его жена Елена и друзья. Евгений Маргулис вспомнит, как в первый раз оказался на концерте Басты и какое огромное впечатление на него, поклонника рок-музыки, произвёл артист. Василий Вакуленко, в свою очередь, расскажет истории создания текстов известных композиций.</desc>
     <title lang="ru">Квартирник НТВ у Маргулиса</title>
-  </programme>
-  <programme start="20261212215500 +0000" stop="20261212232500 +0000" channel="RussiaK.ru@HD">
-    <category lang="ru">Документальный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <credits>
-      <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="С.Резвушкина" /&gt;С.Резвушкина&lt;/span&gt;</producer>
-    </credits>
-    <title lang="ru">Мамонт: ледяной код</title>
-  </programme>
-  <programme start="20261212232500 +0000" stop="20261213033000 +0000" channel="RussiaK.ru@HD">
-    <category lang="ru">Мультфильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Музыка&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Для взрослых&lt;/span&gt;</category>
-    <credits>
-      <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Владимир Самсонов" /&gt;Владимир Самсонов&lt;/span&gt;</producer>
-    </credits>
-    <title lang="ru">"32 декабря". "А в этой сказке было так..."</title>
   </programme>
   <programme start="20261213033000 +0000" stop="20261213044500 +0000" channel="RussiaK.ru@HD">
     <category lang="ru">Мультфильм</category>
@@ -3957,42 +3904,6 @@
     </credits>
     <title lang="ru">Спенсер</title>
     <title lang="en">Spencer</title>
-  </programme>
-  <programme start="20261212213000 +0000" stop="20261212221500 +0000" channel="TVCentr.ru@SD">
-    <category lang="ru">Документальный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Расследование&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <title lang="ru">Следствие ведёт КГБ. Трамвай отчаяния</title>
-  </programme>
-  <programme start="20261212221500 +0000" stop="20261212224500 +0000" channel="TVCentr.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Биографическая&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Досуг&lt;/span&gt;</category>
-    <date>2016</date>
-    <desc lang="ru">Время перемен. Поющие мальчики
-"Премьер-Министр", "На-на", "Динамит", "Иванушки International", "Отпетые мошенники", "Дискотека Авария" - первые кумиры российских девчонок. Поющие мальчики или "бойз-бэнды", как называли их на Западе. Каким образом появились эти коллективы? Через какие конфликты прошли? И что происходит с ними сейчас?</desc>
-    <title lang="ru">10 самых...</title>
-  </programme>
-  <programme start="20261212224500 +0000" stop="20261212232500 +0000" channel="TVCentr.ru@SD">
-    <category lang="ru">Документальный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Документальная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <desc lang="ru">С киноэкранов они лучились жизнелюбием, очаровывали неземной красотой или же подчеркнутой мужественностью. Однако в жизни за пределами экрана им доставались весьма непростые роли. И справиться с ними многим оказалось не под силу. По какой причине Михаил Любезнов в расцвете лет и славы решил принять убойную дозу снотворного? Почему актриса Елена Майорова сожгла себя заживо? Что заставило Леонида Дьячкова шагнуть вниз с балкона четвертого этажа? Почему жизнь звезд нашего кино оказалась коротким метром? Участники: Борис Клюев, актёр; Андрей Апостолов, киновед; Владимир Дубровский, актёр; Светлана Савичева, сестра С. Шерстюка; Наталья Пьянкова, режиссёр; Владимир Хотиненко, режиссёр; Лариса Жуковская, актриса; Татьяна Пилецкая, актриса; Валерий Усков, режиссёр; Людмила Ластухина, племянница Л. Давыдовой; Михаил Боярский, актёр; Олег Зорин, режиссёр; Лариса Луппиан, актриса; Илья Дьячков, брат Л. Дьячкова.</desc>
-    <title lang="ru">Актёрские драмы. Второе дыхание</title>
-  </programme>
-  <programme start="20261212232500 +0000" stop="20261213000500 +0000" channel="TVCentr.ru@SD">
-    <category lang="ru">Документальный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Документальная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <desc lang="ru">С киноэкранов они лучились жизнелюбием, очаровывали неземной красотой или же подчеркнутой мужественностью. Однако в жизни за пределами экрана им доставались весьма непростые роли. И справиться с ними многим оказалось не под силу. По какой причине Михаил Любезнов в расцвете лет и славы решил принять убойную дозу снотворного? Почему актриса Елена Майорова сожгла себя заживо? Что заставило Леонида Дьячкова шагнуть вниз с балкона четвертого этажа? Почему жизнь звезд нашего кино оказалась коротким метром? Участники: Борис Клюев, актёр; Андрей Апостолов, киновед; Владимир Дубровский, актёр; Светлана Савичева, сестра С. Шерстюка; Наталья Пьянкова, режиссёр; Владимир Хотиненко, режиссёр; Лариса Жуковская, актриса; Татьяна Пилецкая, актриса; Валерий Усков, режиссёр; Людмила Ластухина, племянница Л. Давыдовой; Михаил Боярский, актёр; Олег Зорин, режиссёр; Лариса Луппиан, актриса; Илья Дьячков, брат Л. Дьячкова.</desc>
-    <title lang="ru">Актёрские драмы. Второе дыхание</title>
-  </programme>
-  <programme start="20261213000500 +0000" stop="20261213004500 +0000" channel="TVCentr.ru@SD">
-    <category lang="ru">Документальный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Документальная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <desc lang="ru">С киноэкранов они лучились жизнелюбием, очаровывали неземной красотой или же подчеркнутой мужественностью. Однако в жизни за пределами экрана им доставались весьма непростые роли. И справиться с ними многим оказалось не под силу. По какой причине Михаил Любезнов в расцвете лет и славы решил принять убойную дозу снотворного? Почему актриса Елена Майорова сожгла себя заживо? Что заставило Леонида Дьячкова шагнуть вниз с балкона четвертого этажа? Почему жизнь звезд нашего кино оказалась коротким метром? Участники: Борис Клюев, актёр; Андрей Апостолов, киновед; Владимир Дубровский, актёр; Светлана Савичева, сестра С. Шерстюка; Наталья Пьянкова, режиссёр; Владимир Хотиненко, режиссёр; Лариса Жуковская, актриса; Татьяна Пилецкая, актриса; Валерий Усков, режиссёр; Людмила Ластухина, племянница Л. Давыдовой; Михаил Боярский, актёр; Олег Зорин, режиссёр; Лариса Луппиан, актриса; Илья Дьячков, брат Л. Дьячкова.</desc>
-    <title lang="ru">Актёрские драмы. Второе дыхание</title>
   </programme>
   <programme start="20261213004500 +0000" stop="20261213012500 +0000" channel="TVCentr.ru@SD">
     <category lang="ru">Документальный фильм</category>
@@ -6590,57 +6501,6 @@
     <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
     <title lang="ru">Следствие ведёт КГБ. Двойной пролог</title>
   </programme>
-  <programme start="20261212222000 +0000" stop="20261212231000 +0000" channel="Friday.ru@SD">
-    <category lang="ru">Телесериал</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Детектив&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Сериал&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Тобиас Моретти" /&gt;Тобиас Моретти&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Хайнц Вайксленбраун" /&gt;Хайнц Вайксленбраун&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Вольф Бахофнер" /&gt;Вольф Бахофнер&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Герхард Земан" /&gt;Герхард Земан&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Гедеон Буркхарт" /&gt;Гедеон Буркхарт&lt;/span&gt;</actor>
-    </credits>
-    <desc lang="ru">S14 E6 — В глубине
-Владелец ресторана Стефан умирает после того, как выпивает вино, в котором обнаруживают смертельную дозу лекарства для сердца. Под подозрением оказывается его партнер Михаэль, с которым у погибшего были напряжённые отношения.</desc>
-    <episode-num>S14 E6</episode-num>
-    <title lang="ru">Комиссар Рекс</title>
-    <title lang="en">Kommissar Rex</title>
-  </programme>
-  <programme start="20261212231000 +0000" stop="20261212235000 +0000" channel="Friday.ru@SD">
-    <category lang="ru">Телесериал</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Детектив&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Сериал&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Тобиас Моретти" /&gt;Тобиас Моретти&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Хайнц Вайксленбраун" /&gt;Хайнц Вайксленбраун&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Вольф Бахофнер" /&gt;Вольф Бахофнер&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Герхард Земан" /&gt;Герхард Земан&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Гедеон Буркхарт" /&gt;Гедеон Буркхарт&lt;/span&gt;</actor>
-    </credits>
-    <desc lang="ru">S14 E7 — Дом с привидениями
-Владелец ресторана Стефан умирает после того, как выпивает вино, в котором обнаруживают смертельную дозу лекарства для сердца. Под подозрением оказывается его партнер Михаэль, с которым у погибшего были напряжённые отношения.</desc>
-    <episode-num>S14 E7</episode-num>
-    <title lang="ru">Комиссар Рекс</title>
-    <title lang="en">Kommissar Rex</title>
-  </programme>
-  <programme start="20261212235000 +0000" stop="20261213003000 +0000" channel="Friday.ru@SD">
-    <category lang="ru">Телесериал</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Детектив&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Сериал&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Тобиас Моретти" /&gt;Тобиас Моретти&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Хайнц Вайксленбраун" /&gt;Хайнц Вайксленбраун&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Вольф Бахофнер" /&gt;Вольф Бахофнер&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Герхард Земан" /&gt;Герхард Земан&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Гедеон Буркхарт" /&gt;Гедеон Буркхарт&lt;/span&gt;</actor>
-    </credits>
-    <desc lang="ru">S14 E8 — Всё в одну ночь
-Владелец ресторана Стефан умирает после того, как выпивает вино, в котором обнаруживают смертельную дозу лекарства для сердца. Под подозрением оказывается его партнер Михаэль, с которым у погибшего были напряжённые отношения.</desc>
-    <episode-num>S14 E8</episode-num>
-    <title lang="ru">Комиссар Рекс</title>
-    <title lang="en">Kommissar Rex</title>
-  </programme>
   <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="Friday.ru@SD">
     <category lang="ru">Передача</category>
     <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
@@ -8475,30 +8335,6 @@
 Это не просто интеллектуальная игра, в которой дети отвечают на вопросы. Это вселенная знаний с дополненной реальностью. На протяжении игры участники и ведущая взаимодействуют с интерактивной 3D-графикой. В студии, напоминающей космический корабль, появляются виртуальные цифровые объекты, которые иллюстрируют вопросы и ответы на них, что придает проекту зрелищность и вовлекает зрителей в игровой мир по ту сторону экрана. Дети - супергерои этой вселенной. С помощью своих суперспособностей они проходят полосу интеллектуальных препятствий и зарабатывают баллы. Игра состоит из четырех раундов с различными игровыми механиками. В финал выходят два игрока, набравших больше всего баллов.</desc>
     <episode-num>S7 E12</episode-num>
     <title lang="ru">Умнее всех</title>
-  </programme>
-  <programme start="20261212214000 +0000" stop="20261212233500 +0000" channel="Zvezda.ru@HD">
-    <category lang="ru">Документальный сериал</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Познавательное&lt;/span&gt;</category>
-    <desc lang="ru">5-я - 8-я серии
-ДНК России - цикл видеороликов патриотического содержания, направленный на борьбу с фальсификацией истории, популяризацию культурного наследия и традиционных ценностей.</desc>
-    <title lang="ru">ДНК России</title>
-  </programme>
-  <programme start="20261212233500 +0000" stop="20261213005000 +0000" channel="Zvezda.ru@HD">
-    <category lang="ru">Художественный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Детектив&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Фильм&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Леонид Неведомский" /&gt;Леонид Неведомский&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Александр Соловьев" /&gt;Александр Соловьев&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Алексей Эйбоженко" /&gt;Алексей Эйбоженко&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Геннадий Крынкин" /&gt;Геннадий Крынкин&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Юрий Назаров" /&gt;Юрий Назаров&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Елена Шанина" /&gt;Елена Шанина&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Виктор Проскурин" /&gt;Виктор Проскурин&lt;/span&gt;</actor>
-      <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Валерий Михайловский" /&gt;Валерий Михайловский&lt;/span&gt;</producer>
-    </credits>
-    <title lang="ru">По данным уголовного розыска...</title>
   </programme>
   <programme start="20261213005000 +0000" stop="20261213030000 +0000" channel="Zvezda.ru@HD">
     <category lang="ru">Художественный фильм</category>
@@ -10373,42 +10209,6 @@
     <episode-num>E4</episode-num>
     <title lang="ru">20 декабря</title>
   </programme>
-  <programme start="20261212220000 +0000" stop="20261212224000 +0000" channel="ChannelOne.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;ТВ-шоу&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Досуг&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Современное искусство: инструкция по применению
-Софья Троценко и гости подкаста говорят о ключевых этапах развития и направлениях современного искусства.  Темы: история российского современного искусства, значимые произведения, ключевые художники и главные события сферы искусства разных десятилетий: выставка Пикассо в Москве, выставка американского искусства в парке "Сокольники", скандальный разгром выставки в Манеже Никитой Хрущевым, Бульдозерная выставка, исторический аукцион Sotheby's в Москве в 1988 году и многие другие знаковые моменты.</desc>
-    <title lang="ru">ПОДКАСТ.ЛАБ</title>
-  </programme>
-  <programme start="20261212224000 +0000" stop="20261212231500 +0000" channel="ChannelOne.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;ТВ-шоу&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Досуг&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Обязательно к прочтению
-Режиссер и сценарист Аглая Набатникова беседует со своими гостями о литературе.</desc>
-    <title lang="ru">ПОДКАСТ.ЛАБ</title>
-  </programme>
-  <programme start="20261212231500 +0000" stop="20261212235000 +0000" channel="ChannelOne.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;ТВ-шоу&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Досуг&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Свидетели Эйзенштейна
-Почему мир кино может вовлечь нас в происходящее и заставить сопереживать придуманным героям? И почему этот же мир может оставить нас равнодушными? На этот вопрос пытаются ответить историки кино Станислав Дединский и Наталья Рябчикова, исследуя знаковые и известные фильмы отечественного кинематографа и неизвестные страницы судеб их создателей.</desc>
-    <title lang="ru">ПОДКАСТ.ЛАБ</title>
-  </programme>
-  <programme start="20261212235000 +0000" stop="20261213003000 +0000" channel="ChannelOne.ru@HD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;ТВ-шоу&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Досуг&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Кот Шрёдингера
-Научно-популярный подход к самым неожиданным вопросам. Шеф-редактор журнала "Кот Шредингера" Григорий Тарасевич и его гости ответят на ключевые вопросы про науку. Кто такие кошки на самом деле? Почему считается что это не мы их приручили, а они нас? Какой договор скрепил отношения древних людей и кошек? Эволюционировали ли кошки от своих предков, или просто научились себя вести так, как нравится человеку? Что такое время жизни, как оно ощущается в юности и взрослом возрасте, и насколько можно увеличить биологический возраст человека? Что такое суррогатное материнство с точки зрения этики и философии?</desc>
-    <title lang="ru">ПОДКАСТ.ЛАБ</title>
-  </programme>
   <programme start="20261213003000 +0000" stop="20261213011000 +0000" channel="ChannelOne.ru@HD">
     <category lang="ru">Передача</category>
     <category lang="ru">&lt;span&gt;ТВ-шоу&lt;/span&gt;</category>
@@ -11934,22 +11734,6 @@
 Музыкальное шоу талантов приглашает на сцену никому не известных артистов, выступающих в самых разных музыкальных направлениях.  Зрителей ждет небывалое жанровое разнообразие в рамках одного шоу - от рока, рэпа и техно до шансона и поп-музыки.  В каждом выпуске 5 участников и 5 разножанровых номеров, а в зале 5 музыкальных экспертов, профессионально оценивающих выступления, и 55 обычных зрителей, которые руководствуются лишь принципом "нравится - не нравится". Зал голосует, кто из пятерки начинающих продолжит борьбу.  Также в этом году второй шанс получат 8 финалистов первого сезона "Нашей новой музыки", они еще раз выйдут на сцену проекта, но уже с новыми песнями. Смогут ли артисты на сей раз одержать победу в проекте? Победитель проекта, набравший наибольшее количество голосов в финале, удостоится сольного концерта в эфире Первого канала.</desc>
     <title lang="ru">"Наша новая музыка". Новый сезон</title>
   </programme>
-  <programme start="20261212214000 +0000" stop="20261213010000 +0000" channel="Russia1.ru@HD">
-    <category lang="ru">Художественный фильм</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Мелодрама&lt;/span&gt;</category>
-    <category lang="ru">&lt;span itemprop="genre"&gt;Фильм&lt;/span&gt;</category>
-    <credits>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Светлана Смирнова-Марцинкевич" /&gt;Светлана Смирнова-Марцинкевич&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Александр Константинов" /&gt;Александр Константинов&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Юлия Молчанова" /&gt;Юлия Молчанова&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Виталий Куликов" /&gt;Виталий Куликов&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Наталья Ионова" /&gt;Наталья Ионова&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Ника Ивашкевич" /&gt;Ника Ивашкевич&lt;/span&gt;</actor>
-      <actor>&lt;span itemprop="actor" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Яромир Зайцев" /&gt;Яромир Зайцев&lt;/span&gt;</actor>
-      <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Петр Забелин" /&gt;Петр Забелин&lt;/span&gt;</producer>
-    </credits>
-    <title lang="ru">Полярный папа</title>
-  </programme>
   <programme start="20261213010000 +0000" stop="20261213030000 +0000" channel="Russia1.ru@HD">
     <category lang="ru">Художественный фильм</category>
     <category lang="ru">&lt;span itemprop="genre"&gt;Комедия&lt;/span&gt;</category>
@@ -13226,68 +13010,6 @@
       <producer>&lt;span itemprop="director" itemscope="itemscope" itemtype="https://schema.org/Person"&gt;&lt;meta itemprop="name" content="Ульяна Жмурко" /&gt;Ульяна Жмурко&lt;/span&gt;</producer>
     </credits>
     <title lang="ru">До нашей встречи</title>
-  </programme>
-  <programme start="20261212211000 +0000" stop="20261212211500 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Обо всех важнейших событиях в России и в мире.</desc>
-    <title lang="ru">Главные новости</title>
-  </programme>
-  <programme start="20261212211500 +0000" stop="20261212214500 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <desc lang="ru">Передача, в которой каждый найдет для себя что-то новое и интересное.</desc>
-    <title lang="ru">Неделя. Главное</title>
-  </programme>
-  <programme start="20261212214500 +0000" stop="20261212215000 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Обо всех важнейших событиях в России и в мире.</desc>
-    <title lang="ru">Главные новости</title>
-  </programme>
-  <programme start="20261212215000 +0000" stop="20261212230500 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационно-аналитическая&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Ежедневный двухчасовой телемарафон в прямом эфире РБК. В ЧЭЗе переплетается как глубокий анализ событий, так и подача новостей в жанре инфотейнмент. Это информационный калейдоскоп, который привлекает аудиторию разнообразием тематики. Тут органично соседствуют и глубокая экспертиза главных экономических новостей, и критический подход к политическим событиям, и развлекательные блоки, вроде сообщений о новинках мировых автосалонов или обзора телеграм-каналов.</desc>
-    <title lang="ru">ЧЭЗ</title>
-  </programme>
-  <programme start="20261212230500 +0000" stop="20261212231000 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Обо всех важнейших событиях в России и в мире.</desc>
-    <title lang="ru">Главные новости</title>
-  </programme>
-  <programme start="20261212231000 +0000" stop="20261212234000 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <desc lang="ru">Передача, в которой каждый найдет для себя что-то новое и интересное.</desc>
-    <title lang="ru">Неделя. Главное</title>
-  </programme>
-  <programme start="20261212234000 +0000" stop="20261212234500 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационная&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Обо всех важнейших событиях в России и в мире.</desc>
-    <title lang="ru">Главные новости</title>
-  </programme>
-  <programme start="20261212234500 +0000" stop="20261213010500 +0000" channel="RBKTV.ru@SD">
-    <category lang="ru">Передача</category>
-    <category lang="ru">&lt;span&gt;Информационно-аналитическая&lt;/span&gt;</category>
-    <category lang="ru">&lt;span&gt;Инфо&lt;/span&gt;</category>
-    <date>2026</date>
-    <desc lang="ru">Ежедневный двухчасовой телемарафон в прямом эфире РБК. В ЧЭЗе переплетается как глубокий анализ событий, так и подача новостей в жанре инфотейнмент. Это информационный калейдоскоп, который привлекает аудиторию разнообразием тематики. Тут органично соседствуют и глубокая экспертиза главных экономических новостей, и критический подход к политическим событиям, и развлекательные блоки, вроде сообщений о новинках мировых автосалонов или обзора телеграм-каналов.</desc>
-    <title lang="ru">ЧЭЗ</title>
   </programme>
   <programme start="20261213010500 +0000" stop="20261213011000 +0000" channel="RBKTV.ru@SD">
     <category lang="ru">Передача</category>
